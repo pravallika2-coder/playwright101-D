@@ -20,7 +20,7 @@ public class PlaywrightTest extends BaseTest {
         getPage().waitForLoadState(LoadState.NETWORKIDLE);
         Assert.assertTrue(getPage().url().contains("simple-form-demo"));
 
-        String message = "Welcome to Lambda TestMu AI";
+        String message = "Welcome to TestMu AI";
         getPage().locator("input#user-message").fill(message);
         getPage().locator("#showInput").click();
 
@@ -78,7 +78,7 @@ public class PlaywrightTest extends BaseTest {
         getPage().locator("#inputPassword4").fill("P@ssword123");
         getPage().locator("#company").fill("Corp");
         getPage().locator("#websitename").fill("https://corp.example.com");
-        getPage().locator("select[name='country']").selectOption(new SelectOption().setLabel("India"));
+        getPage().locator("select[name='country']").selectOption(new SelectOption().setLabel("United States"));
         getPage().locator("#inputCity").fill("Bangalore");
         getPage().locator("#inputAddress1").fill("123 Main Street");
         getPage().locator("#inputAddress2").fill("2 cross street");
